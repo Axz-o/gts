@@ -1,6 +1,7 @@
 <p align="center">
   <img src="logo.png" width="100%" alt="GTS">
 </p>
+
 # Grande Theft Szach
 
 **An open-world action game by MDZ Games.**
