@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo.jpg?raw=true" width="100%" alt="Grande Theft Szach">
+  <img src="./logo.jpg?raw=true" width="50%" alt="Grande Theft Szach">
 </p>
 
 # Grande Theft Szach
