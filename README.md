@@ -11,7 +11,7 @@ Set in a fictionalized version of Międzyzdroje, Poland, GTS follows the story o
 - Third-person combat
 - Multiplayer
 - Built with Unreal Engine 5 & C++
-[Grande Theft Szach](assets/banner.png)
+[Grande Theft Szach](plakat.jpeg)
 
 ## Development
 
