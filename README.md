@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="logo.png" width="100%" alt="GTS">
+</p>
 # Grande Theft Szach
 
 **An open-world action game by MDZ Games.**
@@ -14,7 +17,7 @@ Set in a fictionalized version of Międzyzdroje, Poland, GTS follows the story o
 
 ---
 ![Grande Theft Szach](plakat.jpeg)
-
+---
 ## Development
 
 GTS is currently in active development. Features, assets and gameplay are subject to change.
