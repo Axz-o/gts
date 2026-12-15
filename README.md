@@ -2,11 +2,17 @@
   <img src="./logo.jpg?raw=true" width="50%" alt="Grande Theft Szach">
 </p>
 
-# Grande Theft Szach
+<h1 align="center">Grande Theft Szach</h1>
 
-**An open-world action game by MDZ Games.**
+<p align="center">
+  <strong>An open-world action game by MDZ Games.</strong>
+</p>
 
-Set in a fictionalized version of Międzyzdroje, Poland, GTS follows the story of the Szach family in a world of crime, chaos and ambition.
+<p align="center">
+  Set in a fictionalized version of Międzyzdroje, Poland, GTS follows the story of the Szach family in a world of crime, chaos and ambition.
+</p>
+
+---
 
 ## About
 
